@@ -1,0 +1,68 @@
+/* Professional Career Platform — Clean Design System */
+/* Inspired by LinkedIn, Indeed, Glassdoor aesthetics */
+:root {
+  /* Primary Blue (LinkedIn-inspired professional blue) */
+  --primary: #0a66c2;
+  --primary-hover: #004182;
+  --primary-light: #e8f3ff;
+  --primary-glow: rgba(10, 102, 194, 0.1);
+
+  /* Success / Growth Green */
+  --secondary: #057642;
+  --secondary-hover: #03572f;
+  --secondary-light: #e6f4ec;
+  --secondary-glow: rgba(5, 118, 66, 0.1);
+
+  /* Warm Accent */
+  --accent: #e16b2e;
+  --accent-hover: #c4571f;
+  --accent-light: #fef3ec;
+
+  /* Danger */
+  --danger: #cc1016;
+  --danger-light: #fce8e8;
+
+  /* Neutral Palette (Clean grays) */
+  --bg-app: #f4f2ee;
+  --bg-sidebar: #ffffff;
+  --bg-card: #ffffff;
+  --bg-input: #ffffff;
+  --bg-hover: #f5f5f5;
+  --border-color: #e0dfdc;
+
+  /* Text Hierarchy */
+  --text-main: #191919;
+  --text-secondary: #404040;
+  --text-muted: #666666;
+  --text-light: #8f8f8f;
+  --text-inverse: #ffffff;
+
+  /* Shadows (subtle and clean) */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.06);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08), 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.07), 0 2px 4px -2px rgba(0, 0, 0, 0.04);
+  --shadow-lg: 0 10px 20px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -4px rgba(0, 0, 0, 0.03);
+  --shadow-card: 0 0 0 1px rgba(0, 0, 0, 0.08), 0 2px 4px rgba(0, 0, 0, 0.04);
+
+  /* Rounded corners */
+  --radius-card: 10px;
+  --radius-btn: 24px;
+  --radius-input: 6px;
+  --radius-badge: 4px;
+
+  /* Transitions */
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.25s ease;
+  --transition-slow: 0.4s ease;
+
+  /* Typography */
+  --font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+
+  /* Scrollbar */
+  --scrollbar-thumb: #c8c8c8;
+  --scrollbar-track: #f0f0f0;
+
+  /* Chat */
+  --chat-ai-bg: #f3f6f8;
+  --chat-user-bg: #e8f3ff;
+}
